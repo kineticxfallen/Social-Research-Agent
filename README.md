@@ -1,6 +1,6 @@
 # Social Research Agent: Phase 1 foundation
 
-A standalone **read-only research-data foundation** for Ezzady. No social-platform scraping, API credentials, automated posting, tool-executing agent, or Status-Sim/Thread-Sim integration. Data is only imported from records you have permission to use.
+A standalone **read-only research-data foundation**. No social-platform scraping, API credentials, automated posting, tool-executing agent, or Status-Sim/Thread-Sim integration. Data is only imported from records you have permission to use.
 
 ## Requirements
 - Node.js 22+ and npm (Windows, Linux or macOS)
